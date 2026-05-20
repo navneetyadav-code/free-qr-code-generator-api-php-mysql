@@ -3,6 +3,23 @@
     "description": "Self-hosted free QR code generator API and dashboard built with pure PHP and MySQL.",
     "type": "project",
     "license": "proprietary",
+    "keywords": [
+        "free-qr-code-generator",
+        "qr-code-generator",
+        "qr-code-api",
+        "dynamic-qr-code",
+        "php-qr-code",
+        "mysql",
+        "self-hosted",
+        "cpanel",
+        "xampp",
+        "qr-code-analytics"
+    ],
+    "homepage": "https://qrcode.navneetyadav.me",
+    "support": {
+        "issues": "https://github.com/navneetyadav-code/free-qr-code-generator-api-php-mysql/issues",
+        "source": "https://github.com/navneetyadav-code/free-qr-code-generator-api-php-mysql"
+    },
     "require": {
         "php": "^8.2",
         "ext-fileinfo": "*",
