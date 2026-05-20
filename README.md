@@ -1,8 +1,10 @@
-# QR Code Management System
+# Free QR Code Generator API Source Code
 
-Production-ready QR Code Management System built with pure PHP, MySQL, HTML, CSS, and JavaScript for XAMPP or cPanel-style shared hosting.
+Self-hosted QR code generator source code with a PHP and MySQL dashboard, dynamic QR redirects, scan analytics, protected QR links, QR verification pages, and JSON API endpoints.
 
 Demo: [qrcode.navneetyadav.me](https://qrcode.navneetyadav.me)
+
+This project is built for developers and small teams looking for a free QR code generator API, dynamic QR code manager, or QR code SaaS starter source code that can run on XAMPP, cPanel, or shared PHP hosting.
 
 ## Highlights
 
@@ -12,6 +14,10 @@ Demo: [qrcode.navneetyadav.me](https://qrcode.navneetyadav.me)
 - Secure auth with roles, bcrypt, sessions, CSRF protection, and rate-limited scan logging
 - Responsive dashboard with analytics charts, filters, pagination, bulk CSV import, and admin user management
 - cPanel-friendly MVC-like structure with no framework dependency and no Docker requirement
+
+## Keywords
+
+Free QR code generator, QR code generator source code, QR code API, free QR code API, PHP QR code generator, MySQL QR code manager, dynamic QR code generator, self-hosted QR code SaaS, QR code analytics, QR code tracking.
 
 ## Stack
 

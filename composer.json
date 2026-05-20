@@ -1,6 +1,6 @@
 {
-    "name": "selfhosted/qr-code-manager",
-    "description": "Production-ready QR code management system built with pure PHP and MySQL.",
+    "name": "selfhosted/free-qr-code-generator-api",
+    "description": "Self-hosted free QR code generator API and dashboard built with pure PHP and MySQL.",
     "type": "project",
     "license": "proprietary",
     "require": {
