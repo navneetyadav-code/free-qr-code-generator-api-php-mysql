@@ -1,0 +1,20 @@
+Options -Indexes
+
+<FilesMatch "(^\.|\.env$|\.env\.|composer\.(json|lock)$|package(-lock)?\.json$|.*\.(sql|log|bak|tmp|ini|conf|md)$)">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+    Header always set X-Frame-Options "DENY"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+</IfModule>
+
+RewriteEngine On
+
+RewriteRule ^(?:config|controllers|database|models|src|storage|vendor|views)(?:/|$) - [F,L,NC]
+
+RewriteCond %{REQUEST_URI} !^/public/
+RewriteRule ^$ public/ [L]
+RewriteRule (.*) public/$1 [L]
